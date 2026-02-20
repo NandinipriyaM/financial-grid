@@ -242,15 +242,3 @@ All environment variables are documented in:
 No secrets are required for local execution.
 
 ---
-
-## 🏁 Submission Notes
-
-- Handles 1,000,000 rows efficiently
-- Custom-built virtualization (no third-party grid libraries used)
-- Full-dataset sorting and filtering
-- Performance-optimized scroll handling
-- Dockerized production deployment
-- Healthcheck configured
-- Evaluator-ready implementation
-
----
